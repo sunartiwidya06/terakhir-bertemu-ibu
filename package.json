@@ -1,0 +1,19 @@
+
+{
+  "name": "terakhir-bertemu-ibu",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion preview index.ts",
+    "build": "remotion render index.ts HariIbu out/video.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
