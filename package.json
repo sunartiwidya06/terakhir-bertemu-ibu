@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "remotion preview index.ts",
+    "start": "remotion studio index.ts",
     "build": "remotion render index.ts HariIbu out/video.mp4"
   },
   "dependencies": {
